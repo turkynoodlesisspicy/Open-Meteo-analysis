@@ -1,0 +1,29 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Sans+SC:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #d7e4f6;
+  background-color: #030712;
+  font-family: 'Noto Sans SC', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(120% 120% at 18% 0%, rgba(8, 145, 178, 0.2) 0%, transparent 55%),
+    radial-gradient(100% 120% at 86% 10%, rgba(245, 158, 11, 0.18) 0%, transparent 52%),
+    linear-gradient(160deg, #020617 0%, #0b1120 55%, #111827 100%);
+  color: #d7e4f6;
+}
+
+#app {
+  min-height: 100vh;
+}
